@@ -4,6 +4,10 @@
       "text": "入门",
       "items": [
         {
+          "text": "项目简介",
+          "path": "Project-Summary.md"
+        },
+        {
           "text": "Web应用程序",
           "path": "Getting-Started.md"
         },
